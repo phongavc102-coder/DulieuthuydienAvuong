@@ -1,10 +1,11 @@
 {
-  "name": "Nhập liệu vận hành hồ đập",
-  "short_name": "VanHanhHo",
+  "name": "Nhập liệu vận hành hồ đập - A Vương",
+  "short_name": "A Vuong Ops",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#031021",
-  "theme_color": "#0d6efd",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Ứng dụng nhập liệu vận hành hồ đập NMTĐ A Vương.",
   "icons": [
     {
       "src": "icons/icon-192.png",
